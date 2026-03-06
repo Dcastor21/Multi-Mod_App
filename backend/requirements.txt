@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+supabase
+redis
+openai
+PyJWT
+httpx
+Pillow
+python-multipart
+pytest
+pytest-asyncio
